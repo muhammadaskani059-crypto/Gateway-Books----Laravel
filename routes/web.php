@@ -9,6 +9,7 @@ use App\Http\Controllers\Admin\BookController;
 use App\Http\Controllers\Admin\TeamController;
 use App\Http\Controllers\Admin\HomeController;
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\CheckoutController;
 
 use App\Http\Controllers\MainController;
 
@@ -106,3 +107,8 @@ Route::get('/contact', [MainController::class, 'contact'])->name('contact');
 
 Route::get('/category/{slug}', [MainController::class, 'category'])->name('category.show');
 Route::get('/book/{slug}', [MainController::class, 'book'])->name('book.show');
+
+// CHECKOUT ROUTES
+Route::get('/checkout', [CheckoutController::class, 'index'])->name('checkout');
+
+Route::post('/checkout', [CheckoutController::class, 'store'])->name('checkout.store');

@@ -173,7 +173,7 @@
 
 						<div class="mc-actions">
 							<a href="#" class="btn btn-danger btn-xs">Clear</a>
-							<a href="" class="btn btn-primary btn-xs pull-right">Checkout</a>
+							<a href="<?php echo e(route('checkout')); ?>" class="btn btn-primary btn-xs pull-right">Checkout</a>
 						</div>
 					</div>
 				</div>

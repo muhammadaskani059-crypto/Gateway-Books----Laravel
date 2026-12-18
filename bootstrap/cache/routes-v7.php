@@ -102,7 +102,7 @@ app('router')->setCompiledRoutes(
         array (
           0 => 
           array (
-            '_route' => 'generated::UP4BciNAp3lbofGb',
+            '_route' => 'generated::NJeNFYm5u4p8PLpU',
           ),
           1 => NULL,
           2 => 
@@ -572,7 +572,7 @@ app('router')->setCompiledRoutes(
         array (
           0 => 
           array (
-            '_route' => 'generated::nDAud68ngm4xYjGX',
+            '_route' => 'generated::piCgIqBAY8LKOnt8',
           ),
           1 => NULL,
           2 => 
@@ -608,7 +608,7 @@ app('router')->setCompiledRoutes(
         array (
           0 => 
           array (
-            '_route' => 'generated::EBTaAo0Gyt4possC',
+            '_route' => 'generated::RWGg1NeZdwEbgajT',
           ),
           1 => NULL,
           2 => 
@@ -738,7 +738,7 @@ app('router')->setCompiledRoutes(
         array (
           0 => 
           array (
-            '_route' => 'generated::rCHd6e2xJ5dgE8dN',
+            '_route' => 'generated::lN8zDPJKHUMovCfB',
           ),
           1 => NULL,
           2 => 
@@ -882,6 +882,42 @@ app('router')->setCompiledRoutes(
           array (
             'GET' => 0,
             'HEAD' => 1,
+          ),
+          3 => NULL,
+          4 => false,
+          5 => false,
+          6 => NULL,
+        ),
+      ),
+      '/checkout' => 
+      array (
+        0 => 
+        array (
+          0 => 
+          array (
+            '_route' => 'checkout',
+          ),
+          1 => NULL,
+          2 => 
+          array (
+            'GET' => 0,
+            'HEAD' => 1,
+          ),
+          3 => NULL,
+          4 => false,
+          5 => false,
+          6 => NULL,
+        ),
+        1 => 
+        array (
+          0 => 
+          array (
+            '_route' => 'checkout.store',
+          ),
+          1 => NULL,
+          2 => 
+          array (
+            'POST' => 0,
           ),
           3 => NULL,
           4 => false,
@@ -1628,7 +1664,7 @@ app('router')->setCompiledRoutes(
       'waitSeconds' => NULL,
       'withTrashed' => false,
     ),
-    'generated::UP4BciNAp3lbofGb' => 
+    'generated::NJeNFYm5u4p8PLpU' => 
     array (
       'methods' => 
       array (
@@ -1651,7 +1687,7 @@ app('router')->setCompiledRoutes(
         'where' => 
         array (
         ),
-        'as' => 'generated::UP4BciNAp3lbofGb',
+        'as' => 'generated::NJeNFYm5u4p8PLpU',
       ),
       'fallback' => false,
       'defaults' => 
@@ -3252,7 +3288,7 @@ app('router')->setCompiledRoutes(
       'waitSeconds' => NULL,
       'withTrashed' => false,
     ),
-    'generated::nDAud68ngm4xYjGX' => 
+    'generated::piCgIqBAY8LKOnt8' => 
     array (
       'methods' => 
       array (
@@ -3273,7 +3309,7 @@ app('router')->setCompiledRoutes(
         'where' => 
         array (
         ),
-        'as' => 'generated::nDAud68ngm4xYjGX',
+        'as' => 'generated::piCgIqBAY8LKOnt8',
       ),
       'fallback' => false,
       'defaults' => 
@@ -3327,7 +3363,7 @@ app('router')->setCompiledRoutes(
       'waitSeconds' => NULL,
       'withTrashed' => false,
     ),
-    'generated::EBTaAo0Gyt4possC' => 
+    'generated::RWGg1NeZdwEbgajT' => 
     array (
       'methods' => 
       array (
@@ -3348,7 +3384,7 @@ app('router')->setCompiledRoutes(
         'where' => 
         array (
         ),
-        'as' => 'generated::EBTaAo0Gyt4possC',
+        'as' => 'generated::RWGg1NeZdwEbgajT',
       ),
       'fallback' => false,
       'defaults' => 
@@ -3668,7 +3704,7 @@ app('router')->setCompiledRoutes(
       'waitSeconds' => NULL,
       'withTrashed' => false,
     ),
-    'generated::rCHd6e2xJ5dgE8dN' => 
+    'generated::lN8zDPJKHUMovCfB' => 
     array (
       'methods' => 
       array (
@@ -3689,7 +3725,7 @@ app('router')->setCompiledRoutes(
         'where' => 
         array (
         ),
-        'as' => 'generated::rCHd6e2xJ5dgE8dN',
+        'as' => 'generated::lN8zDPJKHUMovCfB',
       ),
       'fallback' => false,
       'defaults' => 
@@ -4060,6 +4096,79 @@ app('router')->setCompiledRoutes(
         array (
         ),
         'as' => 'book.show',
+      ),
+      'fallback' => false,
+      'defaults' => 
+      array (
+      ),
+      'wheres' => 
+      array (
+      ),
+      'bindingFields' => 
+      array (
+      ),
+      'lockSeconds' => NULL,
+      'waitSeconds' => NULL,
+      'withTrashed' => false,
+    ),
+    'checkout' => 
+    array (
+      'methods' => 
+      array (
+        0 => 'GET',
+        1 => 'HEAD',
+      ),
+      'uri' => 'checkout',
+      'action' => 
+      array (
+        'middleware' => 
+        array (
+          0 => 'web',
+        ),
+        'uses' => 'App\\Http\\Controllers\\CheckoutController@index',
+        'controller' => 'App\\Http\\Controllers\\CheckoutController@index',
+        'namespace' => NULL,
+        'prefix' => '',
+        'where' => 
+        array (
+        ),
+        'as' => 'checkout',
+      ),
+      'fallback' => false,
+      'defaults' => 
+      array (
+      ),
+      'wheres' => 
+      array (
+      ),
+      'bindingFields' => 
+      array (
+      ),
+      'lockSeconds' => NULL,
+      'waitSeconds' => NULL,
+      'withTrashed' => false,
+    ),
+    'checkout.store' => 
+    array (
+      'methods' => 
+      array (
+        0 => 'POST',
+      ),
+      'uri' => 'checkout',
+      'action' => 
+      array (
+        'middleware' => 
+        array (
+          0 => 'web',
+        ),
+        'uses' => 'App\\Http\\Controllers\\CheckoutController@store',
+        'controller' => 'App\\Http\\Controllers\\CheckoutController@store',
+        'namespace' => NULL,
+        'prefix' => '',
+        'where' => 
+        array (
+        ),
+        'as' => 'checkout.store',
       ),
       'fallback' => false,
       'defaults' => 
